@@ -15,6 +15,6 @@ public class DemoApplication {
 
     @GetMapping("/")
     public String hello() {
-        return "Hello, World! Update version v2";
+        return "Hello, World! Update version v3";
     }
 }
